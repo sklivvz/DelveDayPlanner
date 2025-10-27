@@ -1,0 +1,8 @@
+## Interface: 110205
+## Title: DelveDayPlanner
+## Notes: Daily delve story planner with UI
+## Author: Sklivvz
+## Version: 1.0
+## SavedVariables: DelveDayPlannerDB
+DelveDayPlanner.lua
+DelveDayPlanner_UI.lua
